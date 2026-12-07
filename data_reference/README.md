@@ -1,0 +1,3 @@
+# Data provenance (no dataset redistribution)
+
+Qasper v0.3 test (416 papers), MultiFieldQA-en from LongBench (150 samples). `dataset_sources.json` records the source archive URLs and hashes observed in the original run. `selection_ids.csv` includes only identifiers, token lengths and hashes, not actual source text or annotations. `selection_log.json` records candidate counts. Use Phase 4 data preparation to regenerate the original selection locally. The SHA-256 of the full `selected_documents.json` must match the pinned value in the benchmark. The source archives, full selected texts, prompts, answers and token arrays must remain private until redistribution rights are reviewed.

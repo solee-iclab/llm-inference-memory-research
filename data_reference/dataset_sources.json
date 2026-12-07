@@ -1,0 +1,46 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "transformers": "4.57.1",
+  "python": "3.11.18",
+  "sources": [
+    {
+      "dataset": "qasper",
+      "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz",
+      "archive": "qasper-test-and-evaluator-v0.3.tgz",
+      "bytes": 3865061,
+      "sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72",
+      "official_sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72",
+      "record_count": 416
+    },
+    {
+      "dataset": "multifieldqa_en",
+      "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/main/data.zip",
+      "archive": "longbench-data.zip",
+      "bytes": 113932529,
+      "sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+      "official_sha256": null,
+      "record_count": 150
+    }
+  ],
+  "errors": {},
+  "selection_rule": {
+    "targets": [
+      2048,
+      8192,
+      16384
+    ],
+    "window_relative": 0.25,
+    "qasper_per_target": 2,
+    "longbench_per_target": 1,
+    "qasper_min_questions": 2,
+    "qasper_prefer_questions": 4,
+    "max_questions": 4,
+    "rank": "question-count tier, absolute context length distance, id",
+    "truncation": false,
+    "generation_room_tokens": 128
+  },
+  "selected_documents": 9,
+  "selected_questions": 27,
+  "manifest_sha256": "5dae2a1f70fc72186488e6eecf118d222647a539dda068748f3029616cae93e3"
+}

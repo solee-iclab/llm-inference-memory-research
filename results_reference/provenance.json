@@ -1,0 +1,116 @@
+{
+  "phase1": {
+    "source_archive": "Phase1_Results_20261203_000221_557.zip",
+    "archive_sha256": "dd2374a5c356974c53617a4461491810185003d8d4391c74c9fa0c4fecd59db9",
+    "verified_code": {
+      "experiments/phase1/benchmark_phase1.py": "b672e4fe74e72fef02081e7123b3baae60604fc522e097cd7f584d4deaee37c4"
+    },
+    "redacted_tables": {
+      "raw_trials.csv": [
+        "error",
+        "generated_token_ids"
+      ]
+    }
+  },
+  "phase1b": {
+    "source_archive": "Phase1B_Results_20261203_095707_028.zip",
+    "archive_sha256": "08dc5117657a1c69b86533b5db72dfa96e4f8307e00391de71192de4d666f68f",
+    "verified_code": {
+      "experiments/phase1b/monitor_wddm.ps1": "8309dfa110433f7ba73fe9558741951f6639c3b1faf59092dd178f034b4fa3ce",
+      "experiments/phase1b/benchmark_phase1b.py": "007563b5a45e2a46b914b5ce881f0777147239fa333ad7b328143df2c8212995",
+      "experiments/phase1b/baseline_reference.py": "b672e4fe74e72fef02081e7123b3baae60604fc522e097cd7f584d4deaee37c4"
+    },
+    "redacted_tables": {
+      "raw_trials.csv": [
+        "generated_token_ids",
+        "error"
+      ]
+    }
+  },
+  "phase2": {
+    "source_archive": "Phase2_Results_20261203_101343_197.zip",
+    "archive_sha256": "79011705c9a821e55c9d19bf7dcf1a1c2485e37345164a6091913e0fc6e9b651",
+    "verified_code": {
+      "experiments/phase2/benchmark_phase2.py": "189cf8a4d8864e0a9ce834287ccc74f3978d34fb76c80832859fa6b2e8a4982e",
+      "experiments/phase2/baseline_reference.py": "b672e4fe74e72fef02081e7123b3baae60604fc522e097cd7f584d4deaee37c4",
+      "experiments/phase2/monitor_wddm.ps1": "18212150f78aba9e71a2d29afc84dbfae42285f5cc29f095b2b7796332e46ad4"
+    },
+    "redacted_tables": {
+      "raw_trials.csv": [
+        "generated_token_ids"
+      ]
+    }
+  },
+  "phase3": {
+    "source_archive": "Phase3_Results_20261203_104215_305.zip",
+    "archive_sha256": "3d5bbc54ad97129b753b5a8ca45fa5bb0f1f9474d7558a8029ae283f1a792740",
+    "verified_code": {
+      "experiments/phase3/benchmark_phase3.py": "57aa4a67d971e486f458e96d991f44b3ec566ef3043db35e531776bdba9c7a8d"
+    },
+    "redacted_tables": {
+      "raw_groups.csv": [],
+      "raw_requests.csv": [
+        "generated_token_ids"
+      ]
+    }
+  },
+  "phase4_data": {
+    "source_archive": "Phase4_Data_Results_20261203_112344_219.zip",
+    "archive_sha256": "5df54f958df1b003532eb8b3548aac396ccf60f9fc5815b5a3d5945e49449d95",
+    "verified_code": {
+      "experiments/phase4_data/inspect_datasets.py": "979f94e859af67136feeb1869ec6011b2c8ebecf30113c508da1a3c39e105cb9"
+    }
+  },
+  "phase4a": {
+    "source_archive": "Phase4A_Results_20261203_161501_044.zip",
+    "archive_sha256": "1a530b9dfcc0c4a102b2595cee2f55896978226e98da414cdc8f1a90a58efbac",
+    "verified_code": {
+      "experiments/phase4a/benchmark_phase4a.py": "85cdf2577409437747b8a2c2c123ee9632cbf5fefe290eda9f915a66348b7360"
+    },
+    "redacted_tables": {
+      "raw_trials.csv": [
+        "nvidia_smi_before",
+        "generated_token_ids",
+        "answer",
+        "nvidia_smi_after"
+      ],
+      "quality_pairs.csv": [
+        "full_answer",
+        "chunk_answer"
+      ]
+    }
+  },
+  "phase4b": {
+    "source_archive": "Phase4B_Results_20261203_170330_754.zip",
+    "archive_sha256": "476062298d2012ac85da7168cdaadb911b3254d5b31d3a8f98bc15ec56b373b6",
+    "verified_code": {
+      "experiments/phase4b/benchmark_phase4b.py": "c76c944d8d48c672bc7ad7467aa8767096e15778afc111405c14a7bc03081f1f"
+    },
+    "redacted_tables": {
+      "raw_groups.csv": [],
+      "raw_requests.csv": [
+        "question",
+        "generated_token_ids",
+        "answer",
+        "references"
+      ],
+      "quality_results.csv": [
+        "question",
+        "generated_token_ids",
+        "answer",
+        "references"
+      ],
+      "paired_quality.csv": [
+        "question",
+        "baseline_answer",
+        "optimized_answer",
+        "references"
+      ],
+      "paired_fixed_outputs.csv": [
+        "question",
+        "baseline_answer",
+        "optimized_answer"
+      ]
+    }
+  }
+}

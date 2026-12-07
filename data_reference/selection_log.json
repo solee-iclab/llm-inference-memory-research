@@ -1,0 +1,68 @@
+[
+  {
+    "dataset": "qasper",
+    "target_context_tokens": 2048,
+    "window": [
+      1536,
+      2560
+    ],
+    "eligible_documents": 22,
+    "selected_documents": 2,
+    "target_documents": 2
+  },
+  {
+    "dataset": "qasper",
+    "target_context_tokens": 8192,
+    "window": [
+      6144,
+      10240
+    ],
+    "eligible_documents": 78,
+    "selected_documents": 2,
+    "target_documents": 2
+  },
+  {
+    "dataset": "qasper",
+    "target_context_tokens": 16384,
+    "window": [
+      12288,
+      20480
+    ],
+    "eligible_documents": 4,
+    "selected_documents": 2,
+    "target_documents": 2
+  },
+  {
+    "dataset": "multifieldqa_en",
+    "target_context_tokens": 2048,
+    "window": [
+      1536,
+      2560
+    ],
+    "eligible_documents": 13,
+    "selected_documents": 1,
+    "target_documents": 1
+  },
+  {
+    "dataset": "multifieldqa_en",
+    "target_context_tokens": 8192,
+    "window": [
+      6144,
+      10240
+    ],
+    "eligible_documents": 63,
+    "selected_documents": 1,
+    "target_documents": 1
+  },
+  {
+    "dataset": "multifieldqa_en",
+    "target_context_tokens": 16384,
+    "window": [
+      12288,
+      20480
+    ],
+    "eligible_documents": 14,
+    "selected_documents": 1,
+    "target_documents": 1
+  }
+]

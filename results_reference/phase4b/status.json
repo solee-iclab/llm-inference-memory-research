@@ -1,0 +1,17 @@
+{
+  "successful_measured_groups": 30,
+  "expected_measured_groups": 30,
+  "successful_measured_requests": 66,
+  "expected_measured_requests": 66,
+  "successful_quality_requests": 44,
+  "expected_quality_requests": 44,
+  "baseline_quality_questions": 27,
+  "expected_baseline_quality_questions": 27,
+  "quality_pairs": 17,
+  "expected_quality_pairs": 17,
+  "quality_token_match": 17,
+  "fixed_output_pairs": 33,
+  "fixed_output_token_match": 33,
+  "baseline_subset_mean_f1": 0.3387962117103321,
+  "baseline_subset_mean_em": 0
+}

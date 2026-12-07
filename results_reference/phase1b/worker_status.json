@@ -1,0 +1,26 @@
+[
+  {
+    "case": "control_s2048_b4",
+    "child_return_code": 0
+  },
+  {
+    "case": "baseline_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "chunk2048_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "chunk1024_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "chunk1024_s8192_b2",
+    "child_return_code": 0
+  },
+  {
+    "case": "fused_s8192_b1",
+    "child_return_code": 0
+  }
+]

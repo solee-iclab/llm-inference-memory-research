@@ -1,0 +1,30 @@
+[
+  {
+    "case": "resident_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "math_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "offloaded_s8192_b1",
+    "child_return_code": 0
+  },
+  {
+    "case": "resident_s16384_b2",
+    "child_return_code": 0
+  },
+  {
+    "case": "offloaded_s16384_b2",
+    "child_return_code": 0
+  },
+  {
+    "case": "resident_s16384_b4",
+    "child_return_code": 0
+  },
+  {
+    "case": "offloaded_s16384_b4",
+    "child_return_code": 0
+  }
+]
